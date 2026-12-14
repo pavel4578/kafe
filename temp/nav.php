@@ -1,6 +1,6 @@
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
   <div class="container">
-    <a class="navbar-brand" href="index.php">Кафе «Уют»</a>
+    <a class="navbar-brand" href="index.php">Кафе «ВКУСНЯШКА»</a>
     <div class="navbar-nav ms-auto">
       <a class="nav-link" href="index.php">Главная</a>
       <?php if (!isset($_SESSION['id_user'])): ?>
