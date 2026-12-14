@@ -1,20 +1,10 @@
 <?php
 session_start();
-include 'temp/head.php';
 include 'temp/bd.php';
-session_start();
-if(!empty($_SESSION['role'])){
-    $role=($_SESSION['role']);
-    if($role=='Клиент'){
-        include 'temp/nav_client.php';
-    }
-    if($role=='Админ'){
-        include 'temp/nav_manager.php';
-    }
-}else{
-    include 'temp/nav.php';
-}
+include 'temp/head.php';
+include 'temp/nav.php';
 ?>
+
 <div class="container mt-4">
   <h2 class="mb-4">Наше меню</h2>
   <div class="row">
@@ -39,3 +29,4 @@ if(!empty($_SESSION['role'])){
     <?php endwhile; ?>
   </div>
 </div>
+
